@@ -1,0 +1,13 @@
+{
+  "name": "dispara-pro-landing",
+  "version": "1.0.0",
+  "description": "Landing page do Dispara Pro - Automação Inteligente para WhatsApp",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build step required'",
+    "start": "echo 'Static site - serve index.html'"
+  },
+  "keywords": ["whatsapp", "automation", "landing-page", "marketing"],
+  "author": "Luizgjunior",
+  "license": "MIT"
+}
